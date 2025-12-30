@@ -1,0 +1,14 @@
+D:\workspace\file-exercise\bin\Debug\net8.0\file-exercise.exe
+D:\workspace\file-exercise\bin\Debug\net8.0\file-exercise.deps.json
+D:\workspace\file-exercise\bin\Debug\net8.0\file-exercise.runtimeconfig.json
+D:\workspace\file-exercise\bin\Debug\net8.0\file-exercise.dll
+D:\workspace\file-exercise\bin\Debug\net8.0\file-exercise.pdb
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.AssemblyInfoInputs.cache
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.AssemblyInfo.cs
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.csproj.CoreCompileInputs.cache
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.dll
+D:\workspace\file-exercise\obj\Debug\net8.0\refint\file-exercise.dll
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.pdb
+D:\workspace\file-exercise\obj\Debug\net8.0\file-exercise.genruntimeconfig.cache
+D:\workspace\file-exercise\obj\Debug\net8.0\ref\file-exercise.dll

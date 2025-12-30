@@ -1,0 +1,14 @@
+D:\workspace\HelloWorldApp\bin\Debug\net10.0\HelloWorldApp.exe
+D:\workspace\HelloWorldApp\bin\Debug\net10.0\HelloWorldApp.deps.json
+D:\workspace\HelloWorldApp\bin\Debug\net10.0\HelloWorldApp.runtimeconfig.json
+D:\workspace\HelloWorldApp\bin\Debug\net10.0\HelloWorldApp.dll
+D:\workspace\HelloWorldApp\bin\Debug\net10.0\HelloWorldApp.pdb
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.AssemblyInfoInputs.cache
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.AssemblyInfo.cs
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.csproj.CoreCompileInputs.cache
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.dll
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\refint\HelloWorldApp.dll
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.pdb
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\HelloWorldApp.genruntimeconfig.cache
+D:\workspace\HelloWorldApp\obj\Debug\net10.0\ref\HelloWorldApp.dll

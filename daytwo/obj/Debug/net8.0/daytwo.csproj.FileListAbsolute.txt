@@ -1,0 +1,14 @@
+D:\workspace\daytwo\bin\Debug\net8.0\daytwo.exe
+D:\workspace\daytwo\bin\Debug\net8.0\daytwo.deps.json
+D:\workspace\daytwo\bin\Debug\net8.0\daytwo.runtimeconfig.json
+D:\workspace\daytwo\bin\Debug\net8.0\daytwo.dll
+D:\workspace\daytwo\bin\Debug\net8.0\daytwo.pdb
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.AssemblyInfoInputs.cache
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.AssemblyInfo.cs
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.csproj.CoreCompileInputs.cache
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.dll
+D:\workspace\daytwo\obj\Debug\net8.0\refint\daytwo.dll
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.pdb
+D:\workspace\daytwo\obj\Debug\net8.0\daytwo.genruntimeconfig.cache
+D:\workspace\daytwo\obj\Debug\net8.0\ref\daytwo.dll
